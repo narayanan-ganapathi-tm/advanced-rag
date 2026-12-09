@@ -1,0 +1,11 @@
+langchain-groq
+langchain-core
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+rank-bm25
+pypdf
+numpy
+python-dotenv
+streamlit
+pytest
